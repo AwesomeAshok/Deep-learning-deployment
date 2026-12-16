@@ -28,7 +28,8 @@ if upload_file is not None:
   image=image.resize((28,28))
 
 #convert image to Array
- image_array = 255 - image_array
+image_array = np.array(image)
+image_array = 255 - image_array
 
 # Normalize Image
 
