@@ -27,26 +27,26 @@ if upload_file is not None:
   st.image(image,caption="Uploaded Image")
   image=image.resize((28,28))
 
-#convert image to Array
-image_array = np.array(image)
-image_array = 255 - image_array
+  #convert image to Array
+  image_array = np.array(image)
+  image_array = 255 - image_array
 
-# Normalize Image
+  # Normalize Image
 
-image_array=image_array/255.0
+  image_array=image_array/255.0
 
-# Reshape Image
+  # Reshape Image
 
-image_array=image_array.reshape(1,28,28,1)
+  image_array=image_array.reshape(1,28,28,1)
 
-# Predict Image
-prediction = model.predict(image_array)
-predict_digit=np.argmax(prediction)*100
+  # Predict Image
+  prediction = model.predict(image_array)
+  predict_digit=np.argmax(prediction)*100
 
-# Display Result
-st.success(f"predicted digit:{predict_digit}")
+  # Display Result
+  st.success(f"predicted digit:{predict_digit}")
 
-st.write(f"Confidence:{confidence:.2f}%")
+  st.write(f"Confidence:{confidence:.2f}%")
 
 
 
