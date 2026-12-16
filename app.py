@@ -4,7 +4,7 @@
 import streamlit as st
 import tensorflow as tf
 import numpy as np
-from PIL import image,imageOps
+from PIL import Image,ImageOps
 
 # Load trained CNN model
 model=tf.keras.models.load_model("mnist_cnn.keras")
