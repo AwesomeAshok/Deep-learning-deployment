@@ -1,7 +1,7 @@
 
 # Import libraries
 
-import streanlit as st
+import streamlit as st
 import tensorflow as tf
 import numpy as np
 from PIL import image,imageOps
